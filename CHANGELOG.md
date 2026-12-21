@@ -1,1 +1,2 @@
 - T-01: Added Search Suppliers by Product
+- T-02: Added View Supplier Details
