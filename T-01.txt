@@ -1,0 +1,10 @@
+T-01: Search Suppliers by Product
+
+As a buyer,
+I want to search suppliers by product,
+So that I can quickly find who sells what I need.
+
+Acceptance Criteria:
+- User can enter a product name in the search box.
+- Matching suppliers are displayed.
+- A message appears if no supplier is found.
