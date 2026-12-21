@@ -1,0 +1,10 @@
+T-02: View Supplier Details
+
+As a buyer,
+I want to view a supplier's details,
+So that I can decide whether to contact them.
+
+Acceptance Criteria:
+- User can select a supplier from the list.
+- Supplier name, contact, location and products are displayed.
+- User can go back to the supplier list.
