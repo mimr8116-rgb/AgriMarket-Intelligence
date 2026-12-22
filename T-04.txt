@@ -1,0 +1,13 @@
+T-04: User Management
+
+As an administrator,
+I want to manage user accounts,
+So that I can maintain user information in the system.
+
+Acceptance Criteria:
+1. Administrator can view the user list.
+2. Administrator can add a new user.
+3. Administrator can edit user information.
+4. Administrator can delete a user.
+5. Required information must be validated.
+6. Confirmation message appears after successful actions.
