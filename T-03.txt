@@ -1,0 +1,13 @@
+T-03: Delete Fruit
+
+As an administrator,
+I want to delete a fruit record,
+So that I can remove unavailable or incorrect fruit information.
+
+Acceptance Criteria:
+1. Administrator can select a fruit record.
+2. Delete option is available.
+3. Confirmation appears before deletion.
+4. Selected fruit is removed after confirmation.
+5. Fruit remains unchanged if deletion is cancelled.
+6. Success message appears after deletion.
