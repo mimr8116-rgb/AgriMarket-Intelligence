@@ -1,0 +1,13 @@
+Card Serial: T-05
+Title: Update Fruit Info
+Trello: https://trello.com/c/8BhopMos
+
+User Story:
+As an admin,
+I want to update fruit details,
+So that fruit information remains accurate.
+
+Acceptance Criteria:
+1. An admin can select an existing fruit and edit its details.
+2. Saving valid changes updates the selected record without creating a duplicate.
+3. Reopening the fruit displays the saved details.
