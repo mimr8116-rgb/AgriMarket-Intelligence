@@ -4,3 +4,4 @@
 * T-06: Documented Country Management
 
 T-07: added current weather information
+T-08: added historical weather analysis
