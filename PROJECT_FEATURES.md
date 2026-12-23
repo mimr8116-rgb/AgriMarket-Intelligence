@@ -10,8 +10,6 @@ Users can view the details of a selected supplier.
 
 Admins can edit an existing fruit record and save the updated details.
 
+## T-06: Country Management
 
-
-\## T-06: User Management
-
-Admins can manage registered users, update user information, and activate or deactivate user accounts.
+Admins can add, edit and remove eligible country records to keep international market information organized.
