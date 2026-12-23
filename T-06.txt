@@ -1,14 +1,14 @@
 Card Serial: T-06
-Title: User Management
+Title: Country Management
+Trello: https://trello.com/c/vzbYsZFM
 
 User Story:
 As an admin,
-I want to manage registered users,
-So that I can maintain secure and organized access to the system.
+I want to manage countries,
+So that international market information remains organized.
 
 Acceptance Criteria:
-1. Admin can view all registered users.
-2. Admin can search for a specific user.
-3. Admin can update user information.
-4. Admin can activate or deactivate user accounts.
-5. Unauthorized users cannot access user management.
+1. An admin can add a country and see it in the country list.
+2. An admin can edit an existing country and save the changes.
+3. An admin can delete a country when deletion is permitted.
+4. After refreshing the list, additions and edits remain visible and deleted countries remain absent.
