@@ -1,0 +1,3 @@
+T-08 Historical Weather Analysis
+As a user, I want to analyze past weather, so that I can plan cultivation.
+Acceptance criteria: collect past data, analyze patterns, prepare report.

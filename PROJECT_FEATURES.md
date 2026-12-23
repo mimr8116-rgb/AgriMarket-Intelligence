@@ -14,3 +14,4 @@ Admins can edit an existing fruit record and save the updated details.
 
 Admins can add, edit and remove eligible country records to keep international market information organized.
 T-07: Current Weather Information
+T-08: Historical Weather Analysis
