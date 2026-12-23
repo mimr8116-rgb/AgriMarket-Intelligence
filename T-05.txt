@@ -1,0 +1,14 @@
+Card Serial: T-05
+Title: Delete Fruit
+
+User Story:
+As an admin,
+I want to delete an existing fruit record,
+So that I can remove outdated or incorrect fruit information.
+
+Acceptance Criteria:
+1. Admin can select an existing fruit.
+2. System asks for confirmation before deletion.
+3. Selected fruit is successfully deleted after confirmation.
+4. Cancelling deletion keeps the record unchanged.
+5. Unauthorized users cannot delete fruit records.
