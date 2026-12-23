@@ -3,3 +3,4 @@
 * T-05: Documented Update Fruit Info
 * T-06: Documented Country Management
 
+T-07: added current weather information
