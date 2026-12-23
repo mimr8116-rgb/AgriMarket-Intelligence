@@ -1,0 +1,3 @@
+T-07 Current Weather Information
+As a user, I want to view current weather, so that I can make cultivation decisions.
+Acceptance criteria: collect weather data, show temperature, prepare daily report.
