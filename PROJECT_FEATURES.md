@@ -6,15 +6,12 @@ Users can search for suppliers by entering a product name.
 
 Users can view the details of a selected supplier.
 
+## T-05: Update Fruit Info
 
-
-\# T-05: Delete Fruit
-
-Admins can delete outdated or incorrect fruit records from the system.
+Admins can edit an existing fruit record and save the updated details.
 
 
 
 \## T-06: User Management
 
 Admins can manage registered users, update user information, and activate or deactivate user accounts.
-
